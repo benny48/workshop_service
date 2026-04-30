@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archives
+*.zip
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Github
+.github/
+workflows/
+deploy.yml

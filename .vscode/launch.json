@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+  
+  
+    
+    {
+      "name": "Odoo 17 OTO (venv)",
+      "type": "python",
+      "request": "launch",
+      "program": "/Users/ben/odoo/17.0/odoo-17.0/odoo-bin",
+      "args": ["-c", "/Users/ben/odoo/17.0/conf/odoo.conf"],
+      "python": "/Users/ben/odoo/17.0/venv/bin/python3",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

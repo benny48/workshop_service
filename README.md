@@ -14,3 +14,8 @@ bugfix Task 2:
 - Menghitung pajak 11% dari total amount (bukan 1.11)
 - Perbaikan compute duration days
 """
+
+Task 3
+
+- action_create_sale_order
+- action_create_picking
